@@ -39,7 +39,7 @@ jobs:
         env:
           VITE_AUTHOR_NAME: ${{ vars.AUTHOR_NAME }}
           VITE_AUTHOR_URL: ${{ vars.AUTHOR_URL }}
-        run: node scripts/build-demo.mjs "/${{ github.event.repository.name }}/" "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+        run: node scripts/build-demo.mjs "/" "https://hydrocrm.tezoris.ru/"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: apps/web/dist-demo
